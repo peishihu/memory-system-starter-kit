@@ -4,8 +4,8 @@ Read these rules before working in this workspace. Replace intended setup placeh
 
 ## Session start
 
-1. Read 90_memory/core.md and 01_projects/PROJECTS.md.
-2. Use the routing table. Read only records needed for the task.
+1. Read 90_memory/core.md and 01_projects/PROJECTS.md. Keep preloaded top-level files short so agents follow them reliably.
+2. Use the routing table. Read only records needed for the task. Treat summaries, handoffs, and memory notes as navigation indexes; verify factual, code, or historical details against the underlying source or project log.
 3. Before project edits, read its handoff.md and inspect existing work.
 4. If the project has no records, create them from the templates before substantive work.
 5. If a review is overdue, report it and follow the review checklist within the authorized task scope.
@@ -51,15 +51,17 @@ Keep credentials outside the workspace. Review actual content before sync, backu
 
 Read Current owner in the project handoff before editing. If another session owns it, do not take over without permission. When owner is none, claim the project for this session. Preserve unrelated uncommitted changes. Work sequentially on shared project records.
 
+Do not let parallel sessions write to the same shared 90_memory/ file simultaneously. Stage shared memory updates in the active project record or 00_inbox/, then merge them sequentially. Always regenerate 01_projects/PROJECTS.md from project handoffs instead of editing it concurrently.
+
 ## End of session
 
 For each touched project, update handoff.md and append a log entry. Keep the handoff at 60 lines or fewer and retain Goal, Now, Verified, Blocked, Next, Tried and failed, Constraints, and Pointers. Record tests and limitations. Release ownership when stopping.
 
-Run the dashboard after changing project state. Record explicit corrections with date, evidence, and scope. If Git is configured and a commit is authorized by the workspace owner, inspect and commit only the intended files. Do not push from a local save operation alone.
+Run the dashboard after changing project state. Record explicit corrections, key decisions, and reusable strategies or boundaries with date, evidence, and scope; do not infer personal preferences from one task. If Git is configured and a commit is authorized by the workspace owner, inspect and commit only the intended files. Do not push from a local save operation alone.
 
 ## Wrap-up and review
 
-When the owner asks to wrap up, use 03_resources/templates/project-wrapup.md. Treat finish as completion only when the goal is achieved. Keep pause distinct from completion. Review overdue items using 03_resources/templates/os-reviews.md. Scripts report structural findings; assess their meaning before changing content.
+When the owner asks to wrap up, use 03_resources/templates/project-wrapup.md. Treat finish as completion only when the goal is achieved. Keep pause distinct from completion. Review overdue items using 03_resources/templates/os-reviews.md. Scripts report structural findings; assess their meaning before changing content. For rule or skill evolution, test changes before keeping them and remove rules that no longer add gain (see 03_resources/skills-custom/workspace-os/references/maintain.md).
 
 ## Multiple clients and migration
 

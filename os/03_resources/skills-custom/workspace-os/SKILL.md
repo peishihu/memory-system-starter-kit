@@ -3,7 +3,7 @@ name: workspace-os
 description: Set up and maintain a local memory workspace. Use when creating project records, organizing saved context, reviewing continuity, or migrating a file-based AI workspace.
 metadata:
   author: Pei Shi Hu
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Workspace OS

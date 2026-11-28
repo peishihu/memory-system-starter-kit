@@ -4,11 +4,11 @@ The workspace contains saved records. An agent uses those records when it has pe
 
 ## Core method
 
-1. Keep workspace rules in AGENTS.md. Use a short client entry file when required.
-2. Keep current project state in handoff.md. Keep stable context in README.md. Append history to log.md.
-3. Route memory by task. Load core.md first and other records only when relevant.
+1. Keep workspace rules in AGENTS.md and keep preloaded files short. Long preloaded context reduces rule adherence. Use a short client entry file when required.
+2. Organize memory in four layers: lightweight preloaded context (AGENTS.md, core.md), structured navigation (PROJECTS.md, handoff.md, routing table), topic memory notes (90_memory/*.md), and underlying sources (project log.md, source files, transcripts).
+3. Use indexes to locate information, then verify factual or code details against the underlying source. Do not rely on summaries alone when accuracy matters.
 4. Give each type of content one authoritative home. Use pointers instead of hand-maintained copies.
-5. Check structure with scripts and review meaning with an agent or person.
+5. Check structure with scripts and review meaning against sources with an agent or person.
 6. Keep credentials outside the workspace. Review other private content before any external transfer.
 
 ## Directory roles
@@ -34,9 +34,11 @@ A new session should resume from the handoff and its linked files without the or
 
 ## Learning and review
 
-Record direct corrections promptly. Include date, source, and scope. Keep a new hypothesis separate from a verified preference. Do not turn a single project choice into a global rule.
+Record direct corrections, key decisions, and reusable strategies or boundaries promptly. Include date, source, and scope. Avoid rigid failure-only filters that block stronger models from capturing useful working strategies. Keep a new hypothesis separate from a verified preference, and do not turn a single project choice into a global rule.
 
-Weekly review checks active projects, inbox, routing, and saved corrections. Monthly review consolidates duplicate or stale records. The scripts report structural findings. They do not prove that saved facts are true or complete.
+Do not let parallel sessions edit the same shared 90_memory/ file concurrently. Stage updates in the active project or 00_inbox/ and merge them in one session.
+
+Weekly review checks active projects, inbox, routing, and saved corrections. Monthly review reconciles memory notes against current sources, demotes overly detailed content out of preloaded files, and retests rules after model upgrades so obsolete rules are shortened or removed. Test rule or skill changes on real tasks before keeping them. The scripts report structural findings. They do not prove that saved facts are true or complete.
 
 ## Adaptation and migration
 

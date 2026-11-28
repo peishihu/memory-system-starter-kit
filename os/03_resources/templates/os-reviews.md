@@ -15,9 +15,10 @@ Read the tracker in core.md. Run a review when overdue and within the current au
 ## Monthly
 
 1. Check ongoing standards against their current sources.
-2. Consolidate duplicate and stale memory. Review records near 100 lines; preserve important facts and evidence.
-3. Check routes, client pointers, source-of-truth records, and required templates.
-4. Review method changes for verified usefulness. Reverse ineffective changes.
-5. Record the result and Monthly date after completion.
+2. Reconcile memory entries against current project sources and logs. Fix stale or incorrect facts, merge duplicates, and move project-only lessons into their project. Review records near 100 lines and preserve important evidence.
+3. Demote overly detailed items from preloaded top-level files (AGENTS.md, core.md) into routed notes or decision-log.md so preloaded context stays lean.
+4. Check routes, client pointers, source-of-truth records, and required templates.
+5. Review method changes and active rule trials for verified usefulness. After a major model upgrade or each quarter, retest core rules and high-use skills on real tasks; shorten or reverse rules that no longer add gain.
+6. Record the result and Monthly date after completion.
 
 A correction promoted to an authoritative rule can become a pointer in the lesson log. Preserve required history and follow explicit privacy-removal instructions.

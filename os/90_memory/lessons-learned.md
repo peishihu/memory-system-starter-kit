@@ -1,5 +1,5 @@
 # Corrections and lessons
 
-Record each explicit correction with date, evidence, and scope. Keep untested patterns separate. Do not infer a global preference from a single project choice.
+Record explicit corrections, reusable strategies, and durable boundaries with date, evidence, and scope. Keep untested hypotheses separate from verified rules. Do not infer a global preference from a single project choice.
 
 ## Entries
