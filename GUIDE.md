@@ -40,6 +40,20 @@ Do not let parallel sessions edit the same shared 90_memory/ file concurrently. 
 
 Weekly review checks active projects, inbox, routing, and saved corrections. Monthly review reconciles memory notes against current sources, demotes overly detailed content out of preloaded files, and retests rules after model upgrades so obsolete rules are shortened or removed. Test rule or skill changes on real tasks before keeping them. The scripts report structural findings. They do not prove that saved facts are true or complete.
 
+## Low-token maintenance and token hygiene
+
+A self-maintaining workspace becomes expensive if a flagship cloud model scans every file during weekly and monthly reviews. Split maintenance into three cost tiers instead of hardcoding model brands:
+
+- **Tier 0 (deterministic scripts, 0 tokens):** count lines, check dates, detect missing files, and regenerate `PROJECTS.md`. Never spend tokens on checks a local script can decide reliably.
+- **Tier 1 (local or low-cost model, draft-only):** run non-urgent, repetitive triage (inbox filing proposals, transcript correction candidates, stale-fact flags) on a local model or a fast low-cost model. Output a short exception list marked with `?`; never edit authoritative rules or delete files directly.
+- **Tier 2 (strong model, decision-only):** read only the Tier 0 and Tier 1 exception summary, verify against sources, and apply approved updates.
+
+To keep daily token usage low:
+1. Control the session fixed tax: keep `AGENTS.md`, `core.md`, and active skill descriptions concise; archive unused skills.
+2. Route heavy scans to Tier 0/1 so strong models handle judgment, not full-workspace reading.
+3. Keep routing indexes accurate so agents reach the right file in one jump instead of running many search tool calls.
+4. Keep preloaded top-level files stable and move changing task state into project `handoff.md` files to preserve prompt-cache hits.
+
 ## Adaptation and migration
 
 Read the workspace-os references for setup, extension, maintenance, and migration. Keep one source for each rule. Update its pointers, templates, and applicable check in the same change.

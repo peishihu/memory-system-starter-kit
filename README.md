@@ -27,9 +27,9 @@ If you prefer agent-assisted or manual setup, read [BOOTSTRAP.md](BOOTSTRAP.md).
 ## Daily use
 
 - Start: name the project and requested task. The agent reads the project handoff.
-- Correct: state the correction. The agent records its date, evidence, and scope.
+- Correct: state the correction, decision, or reusable strategy. The agent records its date, evidence, and scope.
 - End: ask the agent to save the current state. The next session reads that record.
-- Review: ask for the weekly review. A session-start hook can remind Claude Code when review is overdue; it does not run a review in the background.
+- Review (low-token): run local scripts first (Tier 0, zero tokens), optionally let a local or low-cost model draft an exception list (Tier 1), and use a strong model only to inspect exceptions and approve edits (Tier 2). A session-start hook can remind Claude Code when review is overdue; it does not run a review in the background.
 
 ## What is included
 

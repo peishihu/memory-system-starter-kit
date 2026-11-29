@@ -12,6 +12,23 @@ The weekly reminder reads saved dates and prints when review is overdue. It does
 
 The correction scanner reads local Claude Code transcripts only. Obtain permission before accessing them. Treat each printed candidate as unverified evidence. It does not cover every client or infer confirmed preferences automatically.
 
+## Three-tier maintenance and token hygiene
+
+Avoid burning flagship-model tokens on routine workspace upkeep. Separate maintenance by cost and risk:
+
+| Tier | Executor | Allowed scope |
+|---|---|---|
+| Tier 0 | Local scripts (`os-health.sh`, `projects-dashboard.sh`, scanners) | Deterministic counts, dates, naming, broken routes, dashboard generation (0 tokens) |
+| Tier 1 | Local model (e.g. Ollama) or low-cost fast model | Non-urgent bulk triage: inbox filing suggestions, transcript candidate filtering, stale-note flags. Draft proposals marked with `?` only; no direct edits to authoritative rules or deletions |
+| Tier 2 | Strong model | Read compact Tier 0/1 exception reports, verify against source files, make judgment calls, and apply approved edits |
+
+Before delegating a recurring Tier 1 task to a local or low-cost model, run one 3-to-5-sample smoke check on real workspace items. Verify that it does not invent paths or miss obvious contradictions. Do not maintain static cloud-model leaderboards; choose among strong cloud models by current task fit.
+
+Keep token usage disciplined:
+- Keep preloaded top-level files (`AGENTS.md`, `core.md`) stable and short so cloud clients preserve prompt-cache hits and high rule adherence.
+- Keep active skill descriptions short and archive unused skills, because every enabled skill description loads at session start.
+- Measure real work by files read and tool turns (or reported token usage when exposed), not by static word count alone. Avoid splitting files so finely that agents run many extra search turns.
+
 ## Reviews and changes
 
 Use the weekly/monthly checklist. Record dates only after the review work is performed. Keep project handoffs current even when a full review is deferred.
