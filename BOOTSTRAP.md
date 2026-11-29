@@ -4,6 +4,17 @@ Use a new destination for the blank template. Do not overwrite an existing works
 
 ## New workspace
 
+You can set up without touching a terminal (Path A) or copy via Python first (Path B).
+
+### Path A: Agent-assisted setup (no terminal required)
+
+1. Unzip the kit.
+2. Open the unpacked kit directory in a file-capable AI agent.
+3. Ask the agent to copy `os/` into a new destination folder (for example `~/Documents/my-ai-workspace`) without overwriting existing content, and keep setup guides outside the new workspace.
+4. Open the new workspace and run the Day-1 interview in `03_resources/skills-custom/workspace-os/references/bootstrap.md`.
+
+### Path B: Terminal copy first
+
 1. Open the unpacked kit directory.
 2. Choose a destination that does not exist.
 3. Run the setup command in README.md with the selected destination.
@@ -13,11 +24,11 @@ Use a new destination for the blank template. Do not overwrite an existing works
 
 Paths can contain spaces. Quote such paths in shell commands. The helper copies the template and preserves script modes. It refuses an existing or symlinked destination.
 
-## Agent-assisted setup
+## Importing memory from existing AI tools (optional)
 
-Give the agent the kit location and a new destination. Ask it to run the helper or copy `os/` without replacing any existing content. Ask it to keep guides outside the operational workspace.
+If you already use ChatGPT, Claude, Gemini, or another assistant, use `os/03_resources/templates/memory-import-prompt.md` to export visible preferences and active projects as Markdown. Place the export in `00_inbox/` or paste it during Day-1 setup. Review every item as draft evidence before saving it into `90_memory/` or project records; never let an import auto-overwrite rules.
 
-The interview must collect answers before replacing placeholders. Do not infer personal facts from the example wording. If a check cannot run, record that limitation instead of claiming a completed setup.
+The interview must collect answers before replacing placeholders. Do not infer personal facts from example wording. If a check cannot run, record that limitation instead of claiming a completed setup.
 
 ## Existing workspace
 

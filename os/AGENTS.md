@@ -15,6 +15,7 @@ Read these rules before working in this workspace. Replace intended setup placeh
 | Task | Read |
 |---|---|
 | New setup or configuration | 03_resources/skills-custom/workspace-os/references/bootstrap.md |
+| Import memory from another AI tool | 03_resources/templates/memory-import-prompt.md |
 | Corrections and working preferences | 90_memory/lessons-learned.md |
 | Durable decisions | 90_memory/decision-log.md |
 | Weekly or monthly review | 03_resources/templates/os-reviews.md |
